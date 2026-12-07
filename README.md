@@ -1,0 +1,2 @@
+# MarketMateAI
+Business purpose
